@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile Card Component</title>
+  <style>
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Kumbh Sans", sans-serif;
+    }
+
+    body {
+      background-color: hsl(185, 75%, 39%);
+      background-image: url('./images/bg-pattern-top.svg'), url('./images/bg-pattern-bottom.svg');
+      background-repeat: no-repeat, no-repeat;
+      background-position: right 52vw bottom 35vh, left 48vw top 52vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    
+    .card {
+      background-color: #fff;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+      max-width: 350px;
+      width: 90%;
+      overflow: hidden;
+      text-align: center;
+    }
+
+    
+    .card-header {
+      background-image: url('./images/bg-pattern-card.svg');
+      background-size: cover;
+      height: 140px;
+      position: relative;
+    }
+
+    
+    .profile-img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      border: 5px solid #fff;
+      position: absolute;
+      bottom: -50px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    
+    .card-body {
+      padding: 60px 20px 20px;
+    }
+
+    .card-body h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: hsl(229, 23%, 23%);
+    }
+
+    .card-body h2 span {
+      color: hsl(227, 10%, 46%);
+      font-weight: 400;
+      margin-left: 5px;
+    }
+
+    .card-body p {
+      font-size: 0.9rem;
+      color: hsl(227, 10%, 46%);
+      margin-top: 5px;
+    }
+
+    
+    .card-footer {
+      display: flex;
+      justify-content: space-around;
+      padding: 20px;
+      border-top: 1px solid hsl(227, 10%, 90%);
+    }
+
+    .card-footer div {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .card-footer h3 {
+      font-size: 1rem;
+      color: hsl(229, 23%, 23%);
+      font-weight: 700;
+    }
+
+    .card-footer p {
+      font-size: 0.75rem;
+      color: hsl(227, 10%, 46%);
+      letter-spacing: 1px;
+      margin-top: 5px;
+    }
+
+    
+    @media (max-width: 450px) {
+      .card {
+        max-width: 320px;
+      }
+
+      .card-body h2 {
+        font-size: 1rem;
+      }
+
+      .card-footer h3 {
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    
+    <div class="card-header">
+      <img class="profile-img" src="./images/image-victor.jpg" alt="Victor Crest" />
+    </div>
+
+
+    <div class="card-body">
+      <h2>Victor Crest <span>26</span></h2>
+      <p>London</p>
+    </div>
+
+    
+    <div class="card-footer">
+      <div>
+        <h3>80K</h3>
+        <p>Followers</p>
+      </div>
+      <div>
+        <h3>803K</h3>
+        <p>Likes</p>
+      </div>
+      <div>
+        <h3>1.4K</h3>
+        <p>Photos</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
